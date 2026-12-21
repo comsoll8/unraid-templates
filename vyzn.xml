@@ -17,7 +17,12 @@ the companion Android TV app. Includes profiles with content-rating gating,
 Continue Watching, genre shelves, hardware (VAAPI) transcoding, optional
 Seerr-backed recommendations/requests, and optional Tailscale for remote
 access — all configurable after install from Control Center > Settings in
-the app itself, no need to edit this template again.</Overview>
+the app itself, no need to edit this template again.
+
+VYZN is a free, open-source hobby project (GPL-3.0), provided "as is" with no
+warranty. It comes with no media: you are responsible for having the rights
+to what you add, play or share, for keeping backups, and for securing your
+own server. Full disclaimer: https://github.com/comsoll8/vyzn#disclaimer</Overview>
   <Category>MediaServer:Video</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/comsoll8/unraid-templates/main/vyzn.xml</TemplateURL>
